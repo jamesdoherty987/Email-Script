@@ -1,0 +1,193 @@
+date,company,email,category,status,details
+2026-12-22T15:25:29,Planet Health Gym Limerick,getfit@planethealthlimerick.ie,fitness,SENT,01a29e5b-8afe-7361-b575-3b24a3cb18df
+2026-12-22T15:25:31,Gleeson Sport Scene,info@gleesonsport.ie,sports_retail,SENT,01a29e5b-932b-7731-b1c4-7f607409f73f
+2026-12-22T15:25:33,JBR Sports,sales@jbrsports.ie,sports_retail,SENT,01a29e5b-9b4a-74d9-9032-93151a35a489
+2026-12-22T15:25:35,Go Gym Limerick,info@gogymlimerick.ie,fitness,SENT,01a29e5b-a397-70b8-babd-ee2ad717ab64
+2026-12-22T15:25:37,Locke Burger,enquiries@lockeburger.com,food,SENT,01a29e5b-abcf-7be0-bee3-45e83675ba4f
+2026-12-22T15:25:40,Coqbull Limerick,limerick@coqbull.com,food,SENT,01a29e5b-b416-7aba-9112-02f8e75af0e9
+2026-12-22T15:25:42,Live95,julie@live95.ie,creative,SENT,01a29e5b-bc45-7c40-bf27-f10b5b38b392
+2026-12-22T15:25:44,Limerick Sports Partnership,info@limericksports.ie,sports_club,SENT,01a29e5b-c47b-7940-a488-05fbae37306b
+2026-12-22T15:25:46,CityGym Limerick,stephen@citygymlk.com,fitness,SENT,01a29e5b-ccc0-7c5e-9635-b8d211cdad41
+2026-12-22T15:25:48,Limerick Physio Rooms,info@limerickphysiorooms.ie,health,SENT,01a29e5b-d500-7763-b860-296ee2a7a16a
+2026-12-22T15:25:50,MyPhysio & Rehab,limerick@myphysio.ie,health,SENT,01a29e5b-dd0e-7a5d-ac6b-8e03cd0ed55e
+2026-12-22T15:25:52,TBB Fitness,coonagh@tbb.ie,fitness,SENT,01a29e5b-e53e-72c4-afbb-c7c318be0051
+2026-12-22T15:25:54,Adrenalin Sports & Cycles,info@adrenalinsports.ie,sports_retail,SENT,01a29e5b-ed65-73ab-b953-0e0bc9b167a5
+2026-12-22T15:25:56,Nature's Hand,info@natureshand.ie,food,SENT,01a29e5b-f5a3-7a51-9b02-39a5dd9c8f05
+2026-12-22T15:25:59,The SpitJack Limerick,limerick@thespitjack.com,food,SENT,01a29e5b-fdd3-7d70-ab1f-d58c684aebf6
+2026-12-22T15:26:01,The Curragower,bookings@curragower.com,nightlife,SENT,01a29e5c-0791-72fd-a499-7fe7b44ccf21
+2026-12-22T15:26:03,Bobby Byrnes,sales@bobbybyrnes.ie,food,SENT,01a29e5c-0fe2-7653-9e11-e316d6de4d93
+2026-12-22T15:26:05,Canteen Limerick,canteenparkway@gmail.com,food,SENT,01a29e5c-187a-73b7-afbb-d9bfdc9f612d
+2026-12-22T15:26:07,Freddy's Limerick,freddysrestaurantlimerick@gmail.com,food,SENT,01a29e5c-20c3-784e-bc88-c5a9825edb7b
+2026-12-22T15:26:09,Limerick Chamber,info@limerickchamber.ie,community,SENT,01a29e5c-28d5-7198-b5e5-3d02c481a09f
+2026-12-22T15:26:11,Limerick City & County Council,customerservices@limerick.ie,community,SENT,01a29e5c-310b-743b-85fc-aa69bdb86aa5
+2026-12-22T15:26:15,Treaty United,commercial@treatyunitedfc.com,sports_club,SENT,01a29e5c-3936-7973-9ebe-5ad2357cf94c
+2026-12-22T15:26:17,Retro Barber (Hackett Barber Shop),info@retrobarbers.ie,beauty,SENT,01a29e5c-4664-7207-9c17-d3528482084c
+2026-12-22T15:26:19,Figaro Barber Shop,brianfigaro@hotmail.com,beauty,SENT,01a29e5c-4e91-794a-8948-7fed236a9f84
+2026-12-22T15:26:21,Lucky Lane,cowboys@luckylane.info,nightlife,SENT,01a29e5c-56bb-746e-9cf4-9cf4010daaab
+2026-12-22T15:26:23,Sweat Box Fitness Studio,sweatboxlimerick@hotmail.com,fitness,SENT,01a29e5c-5ef8-7ef2-afff-5cdc4d155d15
+2026-12-22T15:26:26,Mid West Physiotherapy,info@midwestphysio.ie,health,SENT,01a29e5c-6707-72d0-83d8-a86bef9e373c
+2026-12-22T15:26:28,National Driving School,info@nationaldrivingschool.ie,motoring,SENT,01a29e5c-7086-7747-9bb3-20c686bf94d5
+2026-12-22T15:26:30,3Dental Limerick,limerick@3dental.ie,health,SENT,01a29e5c-78c1-7567-a3d5-82aa5147df13
+2026-12-22T15:26:32,Alexandra Dental,limerick@alexandradental.ie,health,SENT,01a29e5c-80f2-7cc0-a0e0-7895290d5245
+2026-12-22T15:26:34,AutoXpress Limerick,sales@autoxpress.ie,motoring,SENT,01a29e5c-8a9b-7252-8106-5e98a2e758f4
+2026-12-22T15:26:36,Limerick Motor Centre,aonghus@limerickmotorcentre.ie,motoring,SENT,01a29e5c-92ef-7605-9fad-c4a6e9bfacd4
+2026-12-22T15:26:39,Park View Hall Student Accommodation,parkviewhallstudents@outlook.com,student_accom,SENT,01a29e5c-9ab8-7165-a835-0a083ea5f8a5
+2026-12-22T15:26:41,Jerry Flannerys,reservations@jerryflannerys.ie,nightlife,SENT,01a29e5c-a2cb-7c9c-acd3-ad694e367918
+2026-12-22T15:26:43,DOH Pizzas,info@dohpizzas.ie,food,SENT,01a29e5c-ab6e-7cd0-af50-c7033e436985
+2026-12-22T15:26:45,The Buttery,hello@thebuttery.ie,food,SENT,01a29e5c-b3c0-7ae9-b455-d9cf0acd7577
+2026-12-22T15:26:47,Copper and Spice,info@copperandspice.com,food,SENT,01a29e5c-bc0d-7cef-b2f7-3177044a99d1
+2026-12-22T15:26:49,Bradshaws Bar and Kitchen,info@bradshaws.ie,nightlife,SENT,01a29e5c-c472-7f0b-8059-9bf5d7031522
+2026-12-22T15:26:52,La Cucina,castletroy@lacucina.ie,food,SENT,01a29e5c-cca3-7d91-bea1-7dc577325686
+2026-12-22T15:26:54,Finnegans Restaurant,info@mjfinnegans.ie,food,SENT,01a29e5c-d5e0-7a2e-a332-12fd350baea3
+2026-12-22T15:26:56,The Green Yard Cafe,hello@greenyardcafe.ie,food,SENT,01a29e5c-df1f-755a-9006-bcd7df51dcb1
+2026-12-22T15:26:58,The Top House,info@thetophouse.ie,nightlife,SENT,01a29e5c-e741-79c5-8600-ac4c188f4a35
+2026-12-22T15:27:00,The Hamptons Restaurant,table@hamptonsgrill.ie,food,SENT,01a29e5c-ef87-7713-ae97-67f744ecfcf6
+2026-12-22T15:27:02,Russells Catering,info@russellsbar.ie,food,SENT,01a29e5c-f7c1-7ada-8d5c-9f7f1f7be975
+2026-12-22T15:27:04,Ger Pickford Tyres,info@gerpickfordtyres.ie,motoring,SENT,01a29e5c-ffda-7166-b95b-0588850c9949
+2026-12-22T15:27:06,Mid West Tyres,cam@midwesttyres.ie,motoring,SENT,01a29e5d-0815-7afb-acb0-977a98591b4e
+2026-12-22T15:27:09,Modern Tyres,limerick@moderntyres.ie,motoring,SENT,01a29e5d-1035-70cc-b2b4-a66858a3efbd
+2026-12-22T15:27:11,Ballysimon Tyres,ballysimontyres@gmail.com,motoring,SENT,01a29e5d-188f-7aa9-80e6-3d142955bdb7
+2026-12-22T15:27:13,Prestige Car Valeting,info@prestigecarwashlimerick.ie,motoring,SENT,01a29e5d-20a6-7d77-ac70-b398d8170b22
+2026-12-22T15:27:15,Frank Hogan,sales@frankhogan.ie,motoring,SENT,01a29e5d-28cd-71c9-9528-78463d7172d0
+2026-12-22T15:27:17,Lyons of Limerick,sales@lyonsoflimerick.com,motoring,SENT,01a29e5d-3109-79e6-b723-e9e69576f3b9
+2026-12-22T15:27:19,Crescent Shopping Centre,infodesk@clancourt.ie,retail,SENT,01a29e5d-392d-734d-a32b-9896b0fd3f74
+2026-12-22T15:27:21,Browne Ger Print and Design,sales@browneprint.ie,creative,SENT,01a29e5d-418b-7217-ad1b-359b37ca08cc
+2026-12-22T15:27:23,Seventh Heaven Beauty,info@seventhheavenbeauty.ie,beauty,SENT,01a29e5d-49ac-75a5-921c-54f31a6476a0
+2026-12-22T15:27:26,Natural Skincare,info@naturalskincare.ie,beauty,SENT,01a29e5d-51c7-759f-a496-2b695f79bf2b
+2026-12-22T15:27:28,Villageyoga,hello@villagewellness.ie,fitness,SENT,01a29e5d-5ab7-7989-a5ef-052e19965bc2
+2026-12-22T15:27:30,Eatwise,anna@eatwise.ie,food,SENT,01a29e5d-6295-7ab8-b139-b906b1c96dca
+2026-12-22T15:27:32,Revas Spa,relax@revasspa.ie,beauty,SENT,01a29e5d-6a7e-705a-9e26-1c63e937e9c6
+2026-12-22T15:27:34,Total Care Physio,info@totalcarephysio.ie,health,SENT,01a29e5d-72ad-77c5-812c-68332e6d736d
+2026-12-22T15:27:36,Adare Farm,info@adarefarm.ie,food,SENT,01a29e5d-7b71-7293-a3ac-25d5ebd43bdd
+2026-12-22T15:27:38,Ballyhoura Mushrooms,ballyhouramushrooms@gmail.com,food,SENT,01a29e5d-841f-7d35-959f-8919e6b69004
+2026-12-22T15:27:40,Brainstorm Design,info@brainstorm.ie,creative,SENT,01a29e5d-8c36-770c-98b9-7aa3fa2177e0
+2026-12-22T15:27:42,Dooradoyle Gym,info@dooradoylegym.com,fitness,SENT,01a29e5d-9441-7b7a-ba74-c2f6a2028a92
+2026-12-22T15:27:44,Castletroy Physiotherapy Clinic,info@castletroyphysio.com,health,SENT,01a29e5d-9c4f-73d8-a57a-f825bf6e86b8
+2026-12-22T15:27:46,Titan Sports,sales@titansports.ie,sports_retail,SENT,01a29e5d-a464-7497-be9d-a352da61d158
+2026-12-22T15:27:48,Suas Climbing Centre,info@suasclimbing.ie,fitness,SENT,01a29e5d-ac51-7c53-bd5b-3d146989842c
+2026-12-22T15:27:51,Matchbox Fitness,info@matchboxfitness.ie,fitness,SENT,01a29e5d-b41e-7e4b-b5a3-f4f6bee081d9
+2026-12-22T15:27:53,Embody Fitness Limerick,embodyfitnesslimerick@gmail.com,fitness,SENT,01a29e5d-bc5a-7e6e-8de6-d4f477c7fa2a
+2026-12-22T15:27:55,CrossFit Limerick,crossfitlimerick@gmail.com,fitness,SENT,01a29e5d-c476-7ad6-9930-f3bd84bc4c32
+2026-12-22T15:27:57,CrossFit PMI,info@crossfitpmi.com,fitness,SENT,01a29e5d-ccbe-731c-bf48-61865abdcd8f
+2026-12-22T15:27:59,Urban One Fitness,info@urbanonefitness.ie,fitness,SENT,01a29e5d-d501-768f-bd0c-d80cdced945a
+2026-12-22T15:28:01,FIT 100,fit100hq@gmail.com,fitness,SENT,01a29e5d-dd4c-7c08-b3bf-6e916eb6da5a
+2026-12-22T15:28:03,The Limerick Slideby,info@thelimerickslideby.com,fitness,SENT,01a29e5d-e553-767e-a6c3-449d1aaa0d52
+2026-12-22T15:28:05,O'Driscoll's Barbershop,info@odb.ie,beauty,SENT,01a29e5d-edd0-7042-9fe8-4935b9556344
+2026-12-22T15:28:07,Blades Barber Shop,bladesbarbershoplimk@gmail.com,beauty,SENT,01a29e5d-f5a7-7714-a964-0f8de0ee5e88
+2026-12-22T15:28:09,Kelly Richards Printing,info@kellyrichardsprinting.ie,creative,SENT,01a29e5d-fddf-77fd-9427-b1ef13de830e
+2026-12-22T15:28:12,Abbey River Coffee,abbeyrivercoffee@gmail.com,food,SENT,01a29e5e-060d-704c-81f8-5c3d99ed8b1c
+2026-12-22T15:28:14,Wildberry Cafe,wildberrycafelimerick@gmail.com,food,SENT,01a29e5e-0e38-7d38-be4a-303a8bbc832f
+2026-12-22T15:28:16,Bean a Tí Bakery & Cafe,info@beanatibakery.ie,food,SENT,01a29e5e-1662-7551-ba78-c2d6390daf81
+2026-12-22T15:28:18,The Lilac Café & Microbakery,info@thelilaccafemicrobakery.ie,food,SENT,01a29e5e-1e99-7e29-8458-9d8aea2c3dba
+2026-12-22T15:28:20,Sodalicious,jane@sodalicious.ie,food,SENT,01a29e5e-26ca-7a40-830c-ee143d4b93b9
+2026-12-22T15:28:22,Rift Coffee,dalton@riftcoffee.com,food,SENT,01a29e5e-2ef5-7ac2-8167-e827e9d26afe
+2026-12-22T15:28:24,Harpers Coffee House,harperscoffeehouse@gmail.com,food,SENT,01a29e5e-3723-7d78-be70-e2c06b15a571
+2026-12-22T15:28:26,Javinos Caffe,javinos13@gmail.com,food,SENT,01a29e5e-3f6a-74ba-8112-af716df2503c
+2026-12-22T15:28:29,Workshop Coffee House & Cafe,workattheworkshop@gmail.com,food,SENT,01a29e5e-478c-706e-ae54-1dc9f293cc33
+2026-12-22T15:28:31,ACES Limerick,admin@aceslimerick.ie,food,SENT,01a29e5e-50b1-7674-a2d0-4f0be37661f4
+2026-12-22T15:28:33,CASK Limerick,hiya@casklimerick.com,nightlife,SENT,01a29e5e-58be-7b97-b617-76fe52fd3aa8
+2026-12-22T15:28:35,The Bedford,sales@thebedford.ie,nightlife,SENT,01a29e5e-6075-7d02-9b95-cc0eb574b70d
+2026-12-22T15:28:37,Katie Dalys,enquiries@katiedalyslimerick.com,nightlife,SENT,01a29e5e-68ac-747b-b164-fd095491e708
+2026-12-22T15:28:39,Fordes Courtyard,info@fordescourtyard.ie,food,SENT,01a29e5e-709f-7a13-a2e3-1422d4e9ca93
+2026-12-22T15:28:41,The Old Quarter,info@theoldquarter.ie,nightlife,SENT,01a29e5e-78b2-7d8c-85c5-2c4dc2795565
+2026-12-22T15:28:43,Westward Ho,info@westwardho.ie,nightlife,SENT,01a29e5e-80e3-7bab-9d5c-32e7705dcef4
+2026-12-22T15:28:45,Dolans,info@dolans.ie,nightlife,SENT,01a29e5e-891a-7400-b07b-dab2cf5b3f5d
+2026-12-22T15:28:47,Nancy Blake's,bar@nancyblakes.com,nightlife,SENT,01a29e5e-9147-7af3-a179-6643d029cf97
+2026-12-22T15:28:49,Fennessy's Pub,fennessyspub@gmail.com,nightlife,SENT,01a29e5e-997d-7db1-ab00-d73e93a318db
+2026-12-22T15:28:51,Danes Bakery,infothedanesbakery@gmail.com,food,SENT,01a29e5e-a19b-7abe-946d-7605ea16f148
+2026-12-22T15:28:53,Michael O'Loughlin Butchers,michaeltrader1@gmail.com,food,SENT,01a29e5e-a99c-718b-9fb2-aa4db04ca0ef
+2026-12-22T15:28:56,Liam Mulcahy Sports Therapy,mulcahyinjury@hotmail.com,health,SENT,01a29e5e-b1b7-71f0-8c5a-6b3e93bc2358
+2026-12-22T15:28:58,JB Physiotherapy,jbphysiotherapy@gmail.com,health,SENT,01a29e5e-ba65-72e0-89d8-5fee2f2cd990
+2026-12-22T15:29:00,Decathlon Ireland,b2b.ireland@decathlon.com,sports_retail,SENT,01a29e5e-c26b-7756-ac89-baa34758e7e5
+2026-12-22T15:29:02,Intersport Elverys,online@elverys.ie,sports_retail,SENT,01a29e5e-ca9c-7b76-a1fd-dea582200b50
+2026-12-22T15:29:04,Life Style Sports,help@lifestylesports.com,sports_retail,SENT,01a29e5e-d2cd-7e19-b318-b3e241ce2940
+2026-12-22T15:29:06,Zambrero Castletroy,castletroy@zambrero.com,food,SENT,01a29e5e-db03-7679-bf79-c551c3dd0952
+2026-12-22T15:29:08,Radisson Blu Hotel and Spa,sales.limerick@radissonblu.com,hotel,SENT,01a29e5e-e342-7048-a6cc-525cf161f5d8
+2026-12-22T15:29:10,The Savoy Hotel,reservations@savoylimerick.com,hotel,SENT,01a29e5e-ec22-77ca-94cf-28e903fdb339
+2026-12-22T15:29:12,Absolute Hotel Limerick,info@absolutehotel.com,hotel,SENT,01a29e5e-f43d-750c-b7df-b0413172cb9f
+2026-12-22T15:29:14,Herbert & Co Solicitors,info@herbertco.ie,professional,SENT,01a29e5e-fc0d-79b1-ac6b-5da03c8c82d2
+2026-12-22T15:29:17,Meehan Moroney Solicitors,info@meehanmoroney.com,professional,SENT,01a29e5f-03ff-7b81-822c-a6b77bb29808
+2026-12-22T15:29:19,Dermot G. O'Donovan Solicitors,info@dgod.ie,professional,SENT,01a29e5f-0d4a-78c8-9844-ae3904e08206
+2026-12-22T15:29:21,Trevor Bowles Solicitors,trevor@bowlessolicitors.ie,professional,SENT,01a29e5f-1552-71fc-9c40-9de85e739166
+2026-12-22T15:29:23,Hayes Solicitors Limerick,hayessolicitorslimerick@gmail.com,professional,SENT,01a29e5f-1d89-7267-8cc3-bcff075004e2
+2026-12-22T15:29:25,Sweeney McGann Solicitors,enquiries@smglaw.ie,professional,SENT,01a29e5f-2578-762e-b936-a7adba9eec95
+2026-12-22T15:29:27,Hogan Dowling McNamara Solicitors,info@hdm.ie,professional,SENT,01a29e5f-2d70-73e3-af26-2ad76cfded75
+2026-12-22T15:29:29,Kiely McCarthy LLP,info@kielymccarthy.ie,professional,SENT,01a29e5f-3531-7e13-a7e0-1444099f13c0
+2026-12-22T15:29:31,Holmes O'Malley Sexton,info@holmeslaw.ie,professional,SENT,01a29e5f-3d4d-76cb-8b9d-d1d97c182e60
+2026-12-22T15:29:34,o'donnell+co Chartered Accountants,info@odonnellaccountants.ie,professional,SENT,01a29e5f-4581-7ca8-99de-d9b2e15a495d
+2026-12-22T15:29:36,McGrath & Company Accountants,info@mcgrathaccountants.com,professional,SENT,01a29e5f-4e9e-75bf-a3fa-8b439e8abc06
+2026-12-22T15:29:38,Carey Audit Tax Advisory,accounts@careyaudittax.ie,professional,SENT,01a29e5f-56c3-7d51-a07c-80a379a74a5e
+2026-12-22T15:29:40,IFAC Limerick,limerick@ifac.ie,professional,SENT,01a29e5f-6023-7667-953d-c2b79e3bdec9
+2026-12-22T15:29:42,Gallivan Kennedy Insurance Group,info@gki.ie,professional,SENT,01a29e5f-6856-7e09-a186-e28ec11b2c88
+2026-12-22T15:29:44,Mullane Financial Services,info@johnmullane.net,professional,SENT,01a29e5f-707f-77d9-b290-25c666768ab9
+2026-12-22T15:29:46,Chesser Auctioneers,info@chesser.ie,professional,SENT,01a29e5f-78c9-7aa0-a7bc-dab77325dc40
+2026-12-22T15:29:49,Rooney Auctioneers,info@rooneys.eu,professional,SENT,01a29e5f-8117-7370-aa95-9c2cf9b39411
+2026-12-22T15:29:51,Hogan Durkan Estate Agents,info@hogandurkan.ie,professional,SENT,01a29e5f-890e-7e5a-8712-92940607d6c4
+2026-12-22T15:29:53,GVM Auctioneers Limerick,limerick@gvm.ie,professional,SENT,01a29e5f-914b-7779-be99-7fbf07549299
+2026-12-22T15:29:55,de Courcy Estate Agents,limerick@decourcy.ie,professional,SENT,01a29e5f-9971-79c1-be5a-2d1cd6cc8758
+2026-12-22T15:29:57,Sherry FitzGerald Limerick,limerick@sherryfitz.ie,professional,SENT,01a29e5f-a1ab-7ad9-870f-da9cafc7db19
+2026-12-22T15:29:59,Limerick City Hotel,contact@limerickcityhotel.ie,hotel,SENT,01a29e5f-a9d4-7023-98d5-380d0e873d1e
+2026-12-22T15:30:01,Kilmurry Lodge Hotel,info@kilmurrylodge.com,hotel,SENT,01a29e5f-b212-7a4e-bb62-5b4f5f5fa4cc
+2026-12-22T15:30:03,Castletroy Park Hotel,reservations@castletroypark.ie,hotel,SENT,01a29e5f-bb58-702a-8c0e-38e10fc5844f
+2026-12-22T15:30:06,Limerick Strand Hotel,info@strandlimerick.ie,hotel,SENT,01a29e5f-c341-7ca0-88d5-4781e2b3ca76
+2026-12-22T15:30:07,The George Hotel,info@georgelimerick.com,hotel,SENT,01a29e5f-cb55-7d31-a289-99e0913ceedc
+2026-12-22T15:30:10,Clayton Hotel Limerick,reservations1.limerick@claytonhotels.com,hotel,SENT,01a29e5f-d30a-7c70-a1a0-db49f5f2493a
+2026-12-22T15:30:12,Maldron Hotel Limerick,info.limerick@maldronhotels.com,hotel,SENT,01a29e5f-db0d-747c-9548-40dc0a71313d
+2026-12-22T15:30:14,Travelodge Limerick Castletroy,limerickcastletroy@travelodge.ie,hotel,SENT,01a29e5f-e333-79e5-ab1b-2b94c1701a8e
+2026-12-22T15:30:16,Almeda Bed & Breakfast,info@almedabandb.com,hotel,SENT,01a29e5f-eb87-74b5-a697-a502947adec6
+2026-12-22T15:30:18,Fitzgeralds Woodlands Hotel & Spa,hello@woodlands-hotel.ie,hotel,SENT,01a29e5f-f391-7018-a985-08a19d0f2702
+2026-12-22T15:30:20,Every Blooming Thing Flowers,contact@everybloomingthing.ie,retail,SENT,01a29e5f-fbbf-7038-8bbb-1395313c6e4c
+2026-12-22T15:30:22,About Flowers,info@aboutflowers.ie,retail,SENT,01a29e60-03e5-77e4-92ff-37769bed4000
+2026-12-22T15:30:24,Delaney Opticians,info@delaneyopticians.com,health,SENT,01a29e60-0d50-70a1-a751-f1b9dbb267ae
+2026-12-22T15:30:26,Hogan's Life Pharmacy,hoganslimerick@lifepharmacy.ie,health,SENT,01a29e60-1562-737e-a4bc-d2e20baf9189
+2026-12-22T15:30:28,Widdess Fitzgibbon Pharmacy,widdessfitzgibbon55@gmail.com,health,SENT,01a29e60-1d4e-79dc-8ec1-82454be0cbbf
+2026-12-22T15:30:31,OB Dental Clinic,info@obdental.ie,health,SENT,01a29e60-251f-7eb4-b67d-70fd64c99241
+2026-12-22T15:30:33,Optima Physiotherapy,info@optimaphysio.ie,health,SENT,01a29e60-2d6d-738f-8cd9-f23e330f47e5
+2026-12-22T15:30:35,UPMC Sports Medicine Clinic Limerick,sportsmedicine@upmc.ie,health,SENT,01a29e60-3546-7128-9115-ac70c083e5c1
+2026-12-22T15:30:38,Veritas Physio,veritas.physio@gmail.com,health,SENT,01a29e60-3f59-73db-b3c2-40f03ebf353c
+2026-12-22T15:30:40,Tuscany Bistro Castletroy,castletroy@tuscany.ie,food,SENT,01a29e60-4878-7a2a-8fc7-9fcf53f83227
+2026-12-22T15:30:42,The Unicorn Bar & Restaurant,info@theunicorn.ie,nightlife,SENT,01a29e60-51e6-720c-ab25-88d1d6c8a5f2
+2026-12-22T15:30:44,Hook & Ladder Dooradoyle,info@hookandladder.ie,food,SENT,01a29e60-59f8-7825-8290-a4b91c73ca9e
+2026-12-22T15:30:46,Delish Cafe,info@delish.ie,food,SENT,01a29e60-6232-7dbf-bc7a-5e1fa2ae14aa
+2026-12-22T15:30:48,Marco Polo Limerick,info@marcopolo.ie,food,SENT,01a29e60-6a67-73a3-bcb1-57e7da600974
+2026-12-22T15:30:51,Cedar House Cafe & Restaurant,info@cedarhouse.ie,food,SENT,01a29e60-7299-7715-b93f-f84874abbd03
+2026-12-22T15:30:53,Lava Restaurant,lavarestaurantos@gmail.com,food,SENT,01a29e60-7bec-7ecf-82c5-2bfab5b2235c
+2026-12-22T15:30:55,The Locke Bar,enquiries@lockebar.com,nightlife,SENT,01a29e60-83c5-76e1-a188-c2a27e443782
+2026-12-22T15:30:57,Cornstore Limerick,limerick@cornstore.com,nightlife,SENT,01a29e60-8be1-7039-bd33-fcaa259faace
+2026-12-22T15:30:59,Flannery's Bar,info@flannerys.ie,nightlife,SENT,01a29e60-957f-7e29-adcb-cb7114f4b997
+2026-12-22T15:31:01,Limerick City Taxi,info@limericktaxi.net,motoring,SENT,01a29e60-9dd1-73f6-8857-ddb1cdea2b00
+2026-12-22T15:31:04,TK Auto Electrics,info@tkautoelectrics.com,motoring,SENT,01a29e60-a5c9-74a2-b4ec-b84f8cd676f1
+2026-12-22T15:31:07,F&G Motor Factors,fandgmf@gmail.com,motoring,SENT,01a29e60-b519-7704-9090-5b1fd4fe8ed6
+2026-12-22T15:31:09,Fota Auto Parts,fotaautoparts@gmail.com,motoring,SENT,01a29e60-bd6d-7b52-946c-750c4b03f27c
+2026-12-22T15:31:12,Ryan Tyres Limerick,info@ryantyres.ie,motoring,SENT,01a29e60-c548-786f-9c17-4ae987e8b383
+2026-12-22T15:31:14,Snap Printing Limerick,info@limerick.snap.ie,creative,SENT,01a29e60-cd5c-7786-b3e1-42f9cba5482a
+2026-12-22T15:31:16,Docucentre Limerick,print@docucentre.net,creative,SENT,01a29e60-d54f-79c1-8f79-5e66883326eb
+2026-12-22T15:31:18,Studio GBM,sales@studiogbm.ie,creative,SENT,01a29e60-dd4b-7b21-9eeb-804907c0aa6b
+2026-12-22T15:31:20,Limerick Printing,info@limerickprinting.com,creative,SENT,01a29e60-e54f-735f-b95a-c4c0860a15c8
+2026-12-22T15:31:22,Positive Electrical,info@positiveelectrical.ie,trades,SENT,01a29e60-ed6d-75b4-80f0-1f8ed44a6bb7
+2026-12-22T15:31:24,MIC Courtbrack Accommodation,Accommodation@mic.ul.ie,student_accom,SENT,01a29e60-f5a4-7f37-941a-8056c26fa5fc
+2026-12-22T15:31:26,UL Campus Accommodation,accommodation@ul.ie,student_accom,SENT,01a29e60-fdb6-78bf-a2c0-154ba8410300
+2026-12-22T15:31:28,Bowe Dental Limerick City,limerickcity@bowedentalclinic.ie,health,SENT,01a29e61-0607-7bb6-b108-920dac6c26f6
+2026-12-22T15:31:30,Bowe Dental Roxboro,roxboro@bowedentalclinic.ie,health,SENT,01a29e61-0e2f-7a50-8530-63ea7560ca7c
+2026-12-22T15:31:32,Guinan Dental,guinandental@gmail.com,health,SENT,01a29e61-166e-7b0f-b41a-ea8394300aad
+2026-12-22T15:31:34,No.8 Dental & Cosmetic Clinic,info@no8clinic.ie,health,SENT,01a29e61-1e98-7a95-ada4-cf2d627bd3d5
+2026-12-22T15:31:37,Limerick Dental Specialists,info@limerickdentalspecialists.com,health,SENT,01a29e61-26d7-7879-8a69-1c16d6be4c0a
+2026-12-22T15:31:39,Mullane Endodontics,mullaneendo@gmail.com,health,SENT,01a29e61-2f24-7141-b8dc-367a2d01f615
+2026-12-22T15:31:41,O'Neill & Partners Solicitors,info@oneillsolicitors.ie,professional,SENT,01a29e61-3728-7d36-b6d2-01944eed0801
+2026-12-22T15:31:43,Mark Murphy Solicitors,info@markmurphysolicitors.ie,professional,SENT,01a29e61-3f53-72e0-ad42-f1a7f08787bc
+2026-12-22T15:31:45,McMahon O'Brien Tynan Solicitors,mod@modlaw.com,professional,SENT,01a29e61-4791-7168-9cc4-f26a2e972095
+2026-12-22T15:31:47,Coffey & Co Accountants,info@coffeyandco.ie,professional,SENT,01a29e61-5153-70a4-a34d-1a659acf6acf
+2026-12-22T15:31:50,Murphy O'Connor Accountants,info@murphyoconnor.ie,professional,SENT,01a29e61-599f-73c8-a4cd-d444a0b943a1
+2026-12-22T15:31:52,Somers & Associates,info@somersandassociates.ie,professional,SENT,01a29e61-6246-73f2-8722-16c9476b3c00
+2026-12-22T15:31:54,Gallagher Insurance Limerick,ie.retail.info@ajg.com,professional,SENT,01a29e61-6a8c-73c6-8c94-5d868a47fcf1
+2026-12-22T15:31:56,Kevin Jackson Architects,info@kja.ie,professional,SENT,01a29e61-728f-7cc9-99f2-14af8e4e8272
+2026-12-22T15:31:58,DRA Consulting Engineers,info@draconsulting.ie,professional,SENT,01a29e61-7ac4-73c1-a984-c28eb379a58a
+2026-12-22T15:32:00,Diarmuid Keane + Associates,info@diarmuidkeane.ie,professional,SENT,01a29e61-8311-7ce5-b554-3e71b90e9853
+2026-12-22T15:32:02,PUNCH Consulting Engineers,info@punchconsulting.com,professional,SENT,01a29e61-8b28-7b2d-a23b-35d64dfc881c
+2026-12-22T15:32:04,AR Construction,info@arconstruction.ie,trades,SENT,01a29e61-9359-723e-bcb3-3358bbb1b506
+2026-12-22T15:32:06,Collins BCE,info@collinsbce.ie,trades,SENT,01a29e61-9b8b-70cd-aca4-d10d40134e3b
+2026-12-22T15:32:09,BoilerTech Ltd,info@boilertech.ie,trades,SENT,01a29e61-a3ba-7bcf-b06f-e2a01caec43a
+2026-12-22T15:32:11,KJ Electrical,info@kjelectrical.ie,trades,SENT,01a29e61-acf4-7126-9eb5-f6b1b780719d
+2026-12-22T15:32:13,Pat Byrne Plumbing,info@patbyrneplumbing.ie,trades,SENT,01a29e61-b4d2-71df-b1b0-897cc0894fce
+2026-12-22T15:32:15,NB Gas Plumbing & Heating,info@nbgas.ie,trades,SENT,01a29e61-bdf3-7c67-bc9c-2e03585d147a
+2026-12-22T15:32:17,Grace's Garage,info@gracesgarage.ie,motoring,SENT,01a29e61-c61a-717f-aa5f-8b913374402f
